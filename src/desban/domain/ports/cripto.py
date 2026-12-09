@@ -1,0 +1,9 @@
+from __future__ import annotations
+
+from typing import Protocol
+
+
+class Cripto(Protocol):
+    def cifrar(self, texto: str) -> bytes: ...
+    def descifrar(self, cifrado: bytes) -> str: ...
+    def hash_busqueda(self, texto: str) -> str: ...
